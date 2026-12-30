@@ -1,8 +1,6 @@
 # Hey there! 👋
 
-My name is Didrik Wiig-Andersen and I am from Norway. I currently study computer science, mathematics, finance, and statistics in the M&T program at the University of Pennsylvania. 
-
-After graduation in May 2026, I will be working with my co-founder on our startup in San Francisco. 
+My name is Didrik Wiig-Andersen and I am from Norway. I currently study computer science in the MSE program at the University of Pennsylvania. Before this I studied computer science, mathematics, finance, and statistics in the M&T program at the University of Pennsylvania. I enjoy doing research and building things.
 
 ## Tech Stack
 
